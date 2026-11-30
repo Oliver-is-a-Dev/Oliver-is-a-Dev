@@ -29,7 +29,7 @@ I recently participated in creating String, an installable Android app prototype
 
 String includes a Gemini Flash-powered AI assistant that users can chat with about recent posts and moods. When asked about recent posts, the assistant shows the content without identifying the accounts that posted it. Reposting and sending images or videos are not available in this prototype.
 
-**Built with:** React Native, Firebase, Google sign-in, Android Studio, and Antigravity IDE. The app can be installed as an APK. The repository is private.
+**Built with:** React Native, Firebase, Google sign-in, Android Studio, and Antigravity IDE. The app can be installed as an APK. [View the String repository](https://github.com/Oliver-is-a-Dev/String).
 
 ### Alferos Profile Card
 
