@@ -21,9 +21,19 @@ MySQL · GitHub · systems analysis and design
 
 AI tools and workflows, software quality, and the skills behind reliable applications. I'm also interested in learning n8n, Rust, Figma, and Git.
 
-## A project to start with
+## Projects
 
-[Alferos Profile Card](https://github.com/Oliver-is-a-Dev/Alferos-ProfileCard) — a profile card project.
+### String
+
+I recently participated in creating String, an installable Android app prototype inspired by Meta's Threads. It brings conversations into a discussion feed where users can share thoughts, like and comment on posts, and share posts in chats. Users can also message each other and customize their profiles.
+
+String includes a Gemini Flash-powered AI assistant that users can chat with about recent posts and moods. When asked about recent posts, the assistant shows the content without identifying the accounts that posted it. Reposting and sending images or videos are not available in this prototype.
+
+**Built with:** React Native, Firebase, Google sign-in, Android Studio, and Antigravity IDE. The app can be installed as an APK. The repository is private.
+
+### Alferos Profile Card
+
+[View the profile card project](https://github.com/Oliver-is-a-Dev/Alferos-ProfileCard).
 
 ---
 
