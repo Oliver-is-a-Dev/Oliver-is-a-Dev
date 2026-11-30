@@ -1,16 +1,30 @@
-## Hi there 👋
+![Hi, I'm Oliver. Learning, building, improving. Software development and quality assurance.](./assets/banner.svg)
 
-<!--
-**Oliver-is-a-Dev/Oliver-is-a-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## A little about me
 
-Here are some ideas to get you started:
+I'm a software development student interested in building useful applications and understanding how to make them better. I'm exploring quality assurance and working toward learning automated testing for websites and apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning by building, from interfaces and mobile apps to the data and systems behind them.
+
+## What I work with
+
+**Languages**  
+Python · Java · JavaScript · HTML · SQL · PHP
+
+**Apps and interfaces**  
+React · React Native
+
+**Data and tools**  
+MySQL · GitHub · systems analysis and design
+
+## Currently exploring
+
+AI tools and workflows, software quality, and the skills behind reliable applications. I'm also interested in learning n8n, Rust, Figma, and Git.
+
+## A project to start with
+
+[Alferos Profile Card](https://github.com/Oliver-is-a-Dev/Alferos-ProfileCard) — a profile card project.
+
+---
+
+Thanks for stopping by. This space will grow as I learn and build.
